@@ -30,13 +30,6 @@
 
 * Google Maps Embed API
 
-## 📁 Structure
-project-folder/
-├── index.html        # Dashboard 1
-├── trips.html        # Dashboard 2
-├── trips-style.css   # Styles for trips.html
-├── trips-script.js   # JS for trips.html
-└── README.md         # Documentation
 
 ## ⚙️ Setup
 
