@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Trips — Space Theme Dashboard</title>
+<link rel="stylesheet" href="trips-style.css">
+</head>
+
+<body>
+
+<canvas id="spaceCanvas"></canvas>
+
+<div class="wrapper">
+<h2>Trips</h2>
+<div class="cards">
+
+  <div class="card">
+    <h4>Trip Status</h4>
+    <div class="circle-container">
+      <div class="circle" id="tripCircle"
+           style="--value:60; --fill-color:var(--accent-green);">
+        60% Completed
+      </div>
+    </div>
+    <div class="legend">
+      <div><span class="badge-grey"></span> Created (0)</div>
+      <div><span class="badge-yellow"></span> In Transit (2)</div>
+      <div><span class="badge-orange"></span> Reached (1)</div>
+      <div><span class="badge-green"></span> Completed (6)</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h4>Lock Status</h4>
+    <div class="circle-container">
+      <div class="circle" id="lockCircle"
+           style="--value:35; --fill-color:var(--accent-yellow);">
+        35% Locked
+      </div>
+    </div>
+    <div class="legend">
+      <div><span class="badge-orange"></span> Tampered (1)</div>
+      <div><span class="badge-green"></span> Locked (3)</div>
+      <div><span class="badge-red"></span> Unauthorized (0)</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h4>Device Status</h4>
+    <div class="circle-container">
+      <div class="circle" id="deviceCircle"
+           style="--value:50; --fill-color:var(--accent-orange);">
+        50% Active
+      </div>
+    </div>
+    <div class="legend">
+      <div><span class="badge-green"></span> Moving (2)</div>
+      <div><span class="badge-grey"></span> Idle (1)</div>
+      <div><span class="badge-red"></span> Offline (1)</div>
+    </div>
+  </div>
+
+</div>
+
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Trip ID</th>
+<th>Created On</th>
+<th>Vendor</th>
+<th>Route</th>
+<th>Device</th>
+<th>Status</th>
+<th>Driver</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>1</td>
+<td><span class="trip-pill green-pill">LY948161</span></td>
+<td>09/10/2025 05:59 PM IST</td>
+<td>-</td>
+<td>SHEKOU → MUNDRA</td>
+<td><span class="trip-pill yellow-pill">CMAU3773776</span></td>
+<td>Device not linked</td>
+<td>-</td>
+<td>Completed</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td><span class="trip-pill green-pill">LY657646</span></td>
+<td>13/10/2024 10:30 PM IST</td>
+<td>Shahi Exports</td>
+<td>SAH CUSTOM → SAH CUSTOM</td>
+<td><span class="trip-pill yellow-pill">DHL230015</span></td>
+<td>Unauthorized</td>
+<td>YP5318X</td>
+<td>Completed</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td><span class="trip-pill green-pill">7973219</span></td>
+<td>12/10/2024 12:57 PM IST</td>
+<td>Bluedart</td>
+<td>GUKGUH → XMV KS</td>
+<td><span class="trip-pill yellow-pill">KSWLN0061</span></td>
+<td>Tampered</td>
+<td>WB11D6160</td>
+<td>Completed</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+
+<h3>Trip Map</h3>
+
+<div class="map-box">
+  <iframe
+    class="map-embed"
+    src="https://www.google.com/maps?q=28.6139,77.2090&z=4&output=embed"
+    loading="lazy">
+  </iframe>
+</div>
+
+<h3>Trip Summary</h3>
+
+<div class="summary-grid">
+
+  <div class="summary-table">
+    <table>
+      <tr><td>Total Trip Time</td><td>-</td></tr>
+      <tr><td>Total Distance</td><td>0.0 km</td></tr>
+      <tr><td>Avg Speed</td><td>0 km/h</td></tr>
+      <tr><td>Transit Time</td><td>15 days</td></tr>
+      <tr><td>Origin Time</td><td>2 days</td></tr>
+    </table>
+  </div>
+
+  <div class="chart-card">
+    <h4>Trip Duration</h4>
+    <div class="circle small"
+         style="--value:80; --fill-color:var(--accent-green);">
+      80% In Transit
+    </div>
+
+    <div class="legend">
+      <div><span class="badge-green"></span> In Transit</div>
+      <div><span class="badge-grey"></span> In Origin</div>
+    </div>
+  </div>
+
+</div>
+
+</div>
+
+<script src="trips-script.js"></script>
+
+</body>
+</html>
